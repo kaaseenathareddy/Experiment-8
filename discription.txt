@@ -1,0 +1,19 @@
+Uses React functional component with useState hooks for state management.
+
+Preloaded with 3 classic books (1984, The Great Gatsby, To Kill a Mockingbird).
+
+Provides a search feature to filter books by title or author (case-insensitive).
+
+Includes input fields to add new books with title and author.
+
+Prevents adding empty book details (requires both title & author).
+
+Allows users to remove books dynamically from the list.
+
+Displays books in a responsive card-like layout with title and author.
+
+Uses inline CSS styling for simplicity and clean UI.
+
+Ensures real-time updates whenever books are added, removed, or searched.
+
+Serves as a beginner-friendly project to practice React state, forms, and list rendering.
